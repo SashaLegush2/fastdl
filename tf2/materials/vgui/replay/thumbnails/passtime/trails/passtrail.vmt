@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+    "$basetexture" "vgui/replay/thumbnails/passtime/trails/this_texture_does_not_exist"
+    "$translucent" "1"
+    "$ignorez" "1"
+}
