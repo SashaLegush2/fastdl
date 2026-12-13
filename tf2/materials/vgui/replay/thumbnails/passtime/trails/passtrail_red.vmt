@@ -1,0 +1,8 @@
+"UnlitGeneric"
+{
+	"$basetexture" "vgui/replay/thumbnails/passtime/trails/this_texture_does_not_exist"
+	"$color" "{184 56 59}"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$translucent" 1
+}
